@@ -5,10 +5,10 @@
 Summary:	Arabic TrueType fonts
 Name:		fonts-ttf-arabic-kacst
 Version:	2.0
-Release:	18
+Release:	19
 License:	GPLv2
 Group:		System/Fonts/True type
-Url:		https://www.arabeyes.org/resources.php
+Url:		https://www.arabeyes.org/
 Source0:	http://downloads.sourceforge.net/project/arabeyes/kacst_fonts/%{oname}_%{version}.tar.bz2
 BuildArch:	noarch
 BuildRequires:	fontconfig
